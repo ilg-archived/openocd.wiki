@@ -47,4 +47,4 @@ The current stable version of the **GNU ARM Eclipse OpenOCD** packages is 0.9.0
 
 ## Build details
 
-For those interested on the procedure used to build these packages, there are dedicated pages for each platform on the <a href="http://gnuarmeclipse.livius.net/wiki/Main_Page#OpenOCD" target="_blank">project wiki</a>. The <a href="http://gnuarmeclipse.livius.net/wiki/The_OpenOCD_build_procedures" target="_blank">build process</a> is also explained in detail in a <a href="http://gnuarmeclipse.livius.net/wiki/The_OpenOCD_build_procedures" target="_blank">separate page</a>. However, the ultimate source for details are the build scripts themselves, all available from the <a href="https://sourceforge.net/p/gnuarmeclipse/openocd/ci/gnuarmeclipse/tree/gnuarmeclipse/" target="_blank">subproject repository</a>.
+For those interested on the procedure used to build these packages, please read the [[How to build]] page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
