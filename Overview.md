@@ -43,7 +43,7 @@ Please note that the OpenOCD debugging **plug-ins are not included** in these p
 
 ## Updates
 
-The current stable version of the **GNU ARM Eclipse OpenOCD** packages is 0.9.0. Future versions are planned to follow shortly after new original releases. Development versions based on the current repository content may be available from time to time.
+The current stable version of the **GNU ARM Eclipse OpenOCD** packages is 0.9.0. Future versions are planned to follow shortly after new original releases. Development versions based on the current repository content may be available from time to time; they can be identified by the **-dev** suffix used in the file names.
 
 ## Build details
 
