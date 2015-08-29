@@ -62,7 +62,7 @@ The script is available from the SourceForge git repository and can be [viewed o
 
 To download it use the [Download this file](https://sourceforge.net/p/gnuarmeclipse/se/ci/develop/tree/scripts/build-openocd.sh?format=raw) link. If the browser fails, use the following command in a terminal:
 
-    curl -L https://sourceforge.net/p/gnuarmeclipse/se/ci/develop/tree/scripts/build-openocd.sh?format=raw \
+    curl -L https://github.com/gnuarmeclipse/build-scripts/raw/master/scripts/build-openocd.sh \
     -o ~/Downloads/build-openocd.sh
 
 ## Check the script
@@ -189,7 +189,7 @@ When done, be sure you stop boot2docker, to free significant resources (a Virtua
 
 ## More build details
 
-The script is quite complex, and an attempt to explain its functionality is in [The OpenOCD build procedures](/The_OpenOCD_build_procedures "wikilink") page. For the final authoritative details, please refer to the comments available in the [script](https://sourceforge.net/p/gnuarmeclipse/se/ci/develop/tree/scripts/build-openocd.sh).
+The script is quite complex, and an attempt to explain its functionality is in [The OpenOCD build procedures](/The_OpenOCD_build_procedures) page. For the final authoritative details, please refer to the comments available in the [script](https://github.com/gnuarmeclipse/build-scripts/raw/master/scripts/build-openocd.sh).
 
 ## Credits
 
