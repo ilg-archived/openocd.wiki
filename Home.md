@@ -20,4 +20,4 @@ Other links:
 
 ## Releases
 
-* GNU ARM Eclipse OpenOCD (download)
+* [GNU ARM Eclipse OpenOCD 0.9.0-20150519*](https://github.com/gnuarmeclipse/openocd/wiki/Release-v0.9.0-20150519) ([download](https://github.com/gnuarmeclipse/openocd/releases/tag/gae-0.8.0-20150119))
