@@ -37,7 +37,7 @@ All **GNU ARM Eclipse OpenOCD** versions are available from the GitHub [OpenOCD
 
 ## Install
 
-The details of installing the **GNU ARM Eclipse OpenOCD** on various platforms are presented in a dedicated [OpenOCD install](Install) page.
+The details of installing the **GNU ARM Eclipse OpenOCD** on various platforms are presented in a dedicated [Install](Install) page.
 
 Please note that the OpenOCD debugging **plug-ins are not included** in these packages, and need to be installed as usual.
 
