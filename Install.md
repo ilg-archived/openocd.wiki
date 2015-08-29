@@ -4,9 +4,9 @@
 1. [Overview](#overview)
 1. [Documentation](#documentation)
 1. [Windows](#windows)
-1. [OS X]()
-1. [GNU/Linux]()
-1. [Testing]()
+1. [OS X](#os-x)
+1. [GNU/Linux](#gnulinux)
+1. [Testing](#testing)
 
 ## Overview
 
