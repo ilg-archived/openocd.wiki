@@ -11,8 +11,8 @@ The **GNU ARM Eclipse OpenOCD** is a new distribution of [OpenOCD](http://openoc
 
 ## How to build
 
-* How to build (using Docker containers)
-* Change log
+* [[How to build]] (using Docker containers)
+* [[Change log]]
 
 Other links:
 
