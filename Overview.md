@@ -31,7 +31,7 @@ Although most GNU/Linux distributions already provide different versions, we als
 
 ## Download
 
-All **GNU ARM Eclipse OpenOCD** versions are available from the GitHub [OpenOCD Releases](https://github.com/gnuarmeclipse/openocd/releases) page.
+All **GNU ARM Eclipse OpenOCD** versions are available from the GitHub [OpenOCD Releases](https://github.com/gnuarmeclipse/openocd/releases) page. Identify the Latest **Release entry** and carefully read the release page.
 
 ![The OpenOCD Download section.](images/2015/github-gae-openocd-releases.png)
 
