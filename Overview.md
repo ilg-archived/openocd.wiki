@@ -44,13 +44,17 @@ All **GNU ARM Eclipse OpenOCD** versions are available from the GitHub [OpenOCD
 
 ## Install
 
-The details of installing the **GNU ARM Eclipse OpenOCD** on various platforms are presented in a dedicated [Install](Install) page.
+The details of installing the **GNU ARM Eclipse OpenOCD** on various platforms are presented in a dedicated [[Install]] page.
 
 Please note that the OpenOCD debugging **plug-ins are not included** in these packages, and need to be installed as usual.
 
 ## Updates
 
 The current stable version of the **GNU ARM Eclipse OpenOCD** packages is 0.9.0. Future versions are planned to follow shortly after new original releases. Development versions based on the current repository content may be available from time to time; they can be identified by the **-dev** suffix used in the file names.
+
+## Change log
+
+The change log is available as a separate [[Change-log]] page.
 
 ## Build details
 
