@@ -54,7 +54,7 @@ The current stable version of the **GNU ARM Eclipse OpenOCD** packages is 0.9.0
 
 ## Change log
 
-The change log is available as a separate [[Change-log]] page.
+The change log is available as a separate [[Change log]] page.
 
 ## Build details
 
