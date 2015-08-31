@@ -1,5 +1,12 @@
 # The GNU ARM Eclipse OpenOCD
 
+## Quicklinks
+
+If you already know the general facts about QEMU, you can directly skip to:
+
+[OpenOCD install](Install)
+[OpenOCD plug-in usage]()
+
 ## Contents
 1. [Overview](#overview)
 1. [Benefits](#benefits)
