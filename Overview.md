@@ -4,8 +4,8 @@
 
 If you already know the general facts about QEMU, you can directly skip to:
 
-[OpenOCD install](Install)
-[OpenOCD plug-in usage]()
+* [OpenOCD install](Install)
+* [OpenOCD plug-in usage]()
 
 ## Contents
 1. [Overview](#overview)
