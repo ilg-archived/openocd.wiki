@@ -2,7 +2,7 @@
 
 ## Quicklinks
 
-If you already know the general facts about QEMU, you can directly skip to:
+If you already know the general facts about OpenOCD, you can directly skip to:
 
 * [OpenOCD install](Install)
 * [OpenOCD plug-in usage]()
