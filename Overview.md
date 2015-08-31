@@ -2,8 +2,8 @@
 
 ## Contents
 1. [Overview](#overview)
-1. [Compatibility](#compatibility)
 1. [Benefits](#benefits)
+1. [Compatibility](#compatibility)
 1. [Download](#download)
 1. [Install](#install)
 1. [Updates](#updates)
@@ -12,12 +12,6 @@
 ## Overview
 
 The **GNU ARM Eclipse OpenOCD** is a new distribution of [OpenOCD](http://openocd.sourceforge.net), customised for a better/more convenient integration with the **GNU ARM OpenOCD Debugging** plug-in.
-
-## Compatibility
-
-Although it was designed with the GNU ARM Eclipse plug-ins in mind, it can easily be used with any other debugging environment, being fully compatible with the original distribution.
-
-Even more, the Windows version supports the same targets as the version distributed by Freddie Chopin. Similarly, the OS X and GNU/Linux versions support almost the same targets.
 
 ## Benefits
 
@@ -28,6 +22,12 @@ For Windows and OS X users, the main advantage of using **GNU ARM Eclipse OpenO
   ![The OpenOCD Windows setup wizard.](images/2015/openocd-setup-wizard.png)
 
 Although most GNU/Linux distributions already provide different versions, we also provide a Debian x64 version of OpenOCD, which, compared to the standard distribution, has the advantage that is a standalone package, that includes all required libraries and can be installed at any location.
+
+## Compatibility
+
+Although it was designed with the GNU ARM Eclipse plug-ins in mind, it can easily be used with any other debugging environment, being fully compatible with the original distribution.
+
+Even more, the Windows version supports the same targets as the version distributed by Freddie Chopin. Similarly, the OS X and GNU/Linux versions support almost the same targets.
 
 ## Download
 
