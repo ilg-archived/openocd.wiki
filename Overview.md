@@ -41,7 +41,7 @@ Even more, the Windows version supports the same targets as the version distribu
 
 All **GNU ARM Eclipse OpenOCD** versions are available from the GitHub [OpenOCD Releases](https://github.com/gnuarmeclipse/openocd/releases) page. Identify the **Latest release** entry and carefully read the release page.
 
-![The OpenOCD Download section.](images/2015/github-gae-openocd-releases.png)
+![The OpenOCD Releases page.](images/2015/github-gae-openocd-releases.png)
 
 ## Install
 
