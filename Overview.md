@@ -14,6 +14,7 @@ If you already know the general facts about OpenOCD, you can directly skip to:
 1. [Download](#download)
 1. [Install](#install)
 1. [Updates](#updates)
+1. [Change log](#change-log)
 1. [Build details](#build-details)
 
 ## Overview
