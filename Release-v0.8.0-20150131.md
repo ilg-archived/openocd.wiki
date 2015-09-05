@@ -8,7 +8,7 @@ For a better integrations with the GNU ARM Eclipse debug plug-ins, a new distri
 
 The first benefit of using this distribution is **user convenience**, on Windows and OS X the program is packed as a Setup package.
 
-![The OpenOCD Windows Setup.](images/2015/openocd-setup-wizard.png)
+![The OpenOCD Windows Setup.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/openocd-setup-wizard.png)
 
 The current stable release of OpenOCD is 0.8.0; although a bit old, GNU ARM Eclipse follows this version, with no functional changes.
 

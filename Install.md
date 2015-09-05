@@ -33,11 +33,11 @@ Select the win64 file for Windows x64 machines and the win32 file for Windows x
 
 Run the setup as usual.
 
-![The OpenOCD Setup.](images/2015/openocd-setup-wizard.png)
+![The OpenOCD Setup.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/openocd-setup-wizard.png)
 
 It is recommended to keep the default install location:
 
-![Accept the default OpenOCD destination folder.](images/2015/openocd-setup-destination.png)
+![Accept the default OpenOCD destination folder.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/openocd-setup-destination.png)
 
 The default install location is:
 
@@ -45,7 +45,7 @@ The default install location is:
 
 The result is a structure like:
 
-![The OpenOCD folders structure.](images/2015/windows-folders-openocd.png)
+![The OpenOCD folders structure.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/windows-folders-openocd.png)
 
 To check if OpenOCD starts, use the following command:
 
@@ -68,7 +68,7 @@ As for most Windows drivers, to complete the installation, a restart will help.
 
 Connect the ST-LINK/v2 or the DISCOVERY board and check in **Control Panel** → **System** → **Device Manager** if the JTAG is operational.
 
-![ST-LINK Windows device.](images/2015/windows-devices-stlink.png)
+![ST-LINK Windows device.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/windows-devices-stlink.png)
 
 For other probes follow the manufacturer instructions.
 
@@ -90,7 +90,7 @@ As the name implies, this is an OS X package, that can be installed on any rec
 
 Run the install as usual.
 
-![Install the OS X package.](images/2015/openocd-mac-installer.png)
+![Install the OS X package.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/openocd-mac-installer.png)
 
 The package is installed in:
 

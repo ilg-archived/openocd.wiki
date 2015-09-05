@@ -4,15 +4,15 @@ The **GNU ARM Eclipse OpenOCD** is a new distribution of [OpenOCD](http://openoc
 
 ## How to use
 
-* [[Overview]]
-* [[Install]]
+* [Overview](Overview)
+* [Install](Install)
 * The OpenOCD debugging plug-in
 * [Support](https://github.com/gnuarmeclipse/openocd/issues/1)
 
 ## How to build
 
-* [[How to build]] (using Docker containers)
-* [[Change log]]
+* [How to build](How-to-build) (using Docker containers)
+* [Change log](Change-log)
 
 Other links:
 

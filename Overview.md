@@ -27,7 +27,7 @@ For Windows and OS X users, the main advantage of using **GNU ARM Eclipse OpenO
 
   * the Windows version is distributed as a setup wizard that handles all install details, including adding the proper keys to the windows registry, that can help the plug-in to automatically discover the OpenOCD location;
   * the OS X version is distributed as a standard .pkg install package.
-  ![The OpenOCD Windows setup wizard.](images/2015/openocd-setup-wizard.png)
+  ![The OpenOCD Windows setup wizard.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/openocd-setup-wizard.png)
 
 Although most GNU/Linux distributions already provide different versions, we also provide a Debian x64 version of OpenOCD, which, compared to the standard distribution, has the advantage that is a standalone package, that includes all required libraries and can be installed at any location.
 
@@ -41,11 +41,11 @@ Even more, the Windows version supports the same targets as the version distribu
 
 All **GNU ARM Eclipse OpenOCD** versions are available from the GitHub [OpenOCD Releases](https://github.com/gnuarmeclipse/openocd/releases) page. Identify the **Latest release** entry and carefully read the release page.
 
-![The OpenOCD Releases page.](images/2015/github-gae-openocd-releases.png)
+![The OpenOCD Releases page.](https://github.com/gnuarmeclipse/openocd/wiki/images/2015/github-gae-openocd-releases.png)
 
 ## Install
 
-The details of installing the **GNU ARM Eclipse OpenOCD** on various platforms are presented in a dedicated [[Install]] page.
+The details of installing the **GNU ARM Eclipse OpenOCD** on various platforms are presented in a dedicated [Install](Install) page.
 
 Please note that the OpenOCD debugging **plug-ins are not included** in these packages, and need to be installed as usual.
 
@@ -55,8 +55,9 @@ The current stable version of the **GNU ARM Eclipse OpenOCD** packages is 0.9.0
 
 ## Change log
 
-The change log is available as a separate [[Change log]] page.
+The change log is available as a separate [Change log](Change-log) page.
 
 ## Build details
 
-For those interested on the procedure used to build these packages, please read the [[How to build]] page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
+For those interested on the procedure used to build these packages, please read the [How to build](How-to-build) page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
+
